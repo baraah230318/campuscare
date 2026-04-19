@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusCare Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="brand-link">
+      <img src="logo.png" alt="University Logo" class="uni-logo">
+      <span class="brand-name">CampusCare</span>
+    </a>
+
+    <nav class="top-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="students.html">Students</a>
+      <a href="student-profile.html">Profile</a>
+      <a href="emergency.html">Emergency</a>
+      <a href="login.html">Logout</a>
+    </nav>
+  </header>
+
+  <section class="dashboard-header">
+    <h1>Search Student Medical Record</h1>
+    <p>Enter Student ID to display student health information quickly during emergencies.</p>
+  </section>
+
+  <section class="dashboard-search">
+    <div class="search-box">
+      <input type="text" id="studentId" placeholder="Enter Student ID" />
+      <button onclick="searchStudent()">Search</button>
+      <button type="button" class="clear-btn" onclick="clearProfile()">Clear</button>
+    </div>
+  </section>
+
+  <section class="profile-section">
+    <h2>Student Health Profile</h2>
+
+    <div class="profile-card">
+      <div class="profile-grid">
+        <div><strong>Student Name:</strong> <span id="name">-</span></div>
+        <div><strong>Student ID:</strong> <span id="id">-</span></div>
+        <div><strong>Major:</strong> <span id="major">-</span></div>
+        <div><strong>Level:</strong> <span id="level">-</span></div>
+        <div><strong>Blood Type:</strong> <span id="blood">-</span></div>
+        <div><strong>Allergies:</strong> <span id="allergy">-</span></div>
+        <div><strong>Diseases:</strong> <span id="disease">-</span></div>
+        <div><strong>Medication:</strong> <span id="medication">-</span></div>
+        <div><strong>Emergency Contact:</strong> <span id="contact">-</span></div>
+      </div>
+
+      <div class="alert-box-show" id="alertBox" style="display: none;">
+        ⚠ Emergency Alert: This student has a critical medical condition.
+      </div>
+
+      <div class="dashboard-buttons">
+        <a href="student-profile.html">
+          <button class="back-btn">Full Profile</button>
+        </a>
+
+        <a href="emergency.html">
+          <button class="back-btn">Emergency</button>
+        </a>
+
+        <a href="students.html">
+          <button class="back-btn">Students List</button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
